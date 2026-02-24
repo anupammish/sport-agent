@@ -1,0 +1,17 @@
+node_modules/
+
+# Env files
+.env
+.env.*
+!.env.example
+server/.env
+web/.env
+
+# Build artifacts
+web/.next/
+web/out/
+server/coverage/
+*.log
+
+# OS files
+.DS_Store

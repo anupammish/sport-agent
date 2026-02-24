@@ -1,0 +1,225 @@
+{
+  "users": [
+    {
+      "id": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "favorite_sport": "cricket",
+      "favorite_team": "India",
+      "experience_level": "Regular",
+      "createdAt": "2026-02-23T11:23:18.427Z"
+    }
+  ],
+  "chatHistory": [
+    {
+      "id": "27d717dd-9f3a-473a-ae66-be029b3525ee",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "role": "user",
+      "content": "What should I watch?",
+      "createdAt": "2026-02-23T11:24:42.641Z"
+    },
+    {
+      "id": "53aaa420-2fb4-411a-a17d-36b1e6d3465c",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "role": "assistant",
+      "content": "Watch India vs Australia first.\n1) India vs Australia (ODI Series)\n2) Celtics vs Warriors (NBA)\n3) Barcelona vs Real Madrid (La Liga)\nBest pick: India vs Australia. Want deeper analysis?",
+      "createdAt": "2026-02-23T11:24:42.642Z"
+    },
+    {
+      "id": "b3c49e53-a5b0-4f45-a109-ca314380f635",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "role": "user",
+      "content": "Want deeper analysis?",
+      "createdAt": "2026-02-23T11:24:55.006Z"
+    },
+    {
+      "id": "970758a9-871b-4210-bf19-3829d90f7a17",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "role": "assistant",
+      "content": "Best move now: watch India vs Australia.\nYou follow India, so I prioritized cricket matchups for you.\nQuick call: Pick: India | Confidence: Medium | Why: Top-order consistency advantage.",
+      "createdAt": "2026-02-23T11:24:55.007Z"
+    },
+    {
+      "id": "3f91b8df-a8bb-4adf-b473-1db3408f5d80",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "role": "user",
+      "content": "Want match recommendations?",
+      "createdAt": "2026-02-23T11:25:14.718Z"
+    },
+    {
+      "id": "de9eadec-6b2d-423b-9e6e-c2e4b9c4f502",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "role": "assistant",
+      "content": "Best move now: watch India vs Australia.\nYou follow India, so I prioritized cricket matchups for you.\nQuick call: Pick: India | Confidence: Medium | Why: Top-order consistency advantage.",
+      "createdAt": "2026-02-23T11:25:14.718Z"
+    },
+    {
+      "id": "6cacb48a-c582-4e45-869d-1e575f4753f6",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "role": "user",
+      "content": "Looking for fantasy tips?",
+      "createdAt": "2026-02-23T11:25:28.507Z"
+    },
+    {
+      "id": "f2352ab5-6ec7-4a08-8762-5ce1dc4183de",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "role": "assistant",
+      "content": "Best move now: watch India vs Australia.\nYou follow India, so I prioritized cricket matchups for you.\nQuick call: Pick: India | Confidence: Medium | Why: Top-order consistency advantage.",
+      "createdAt": "2026-02-23T11:25:28.507Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "87e0a39b-f290-4d41-aceb-ad1709a00904",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "favorite_team",
+      "message": "India plays Australia at 9:49:27 PM",
+      "createdAt": "2026-02-23T11:23:18.627Z"
+    },
+    {
+      "id": "1ed60666-09a8-4a52-b9e4-b40272b98103",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "big_match",
+      "message": "Big match reminder: Barcelona vs Real Madrid starts soon.",
+      "createdAt": "2026-02-23T11:23:18.627Z"
+    },
+    {
+      "id": "a70ccd4e-e64f-48f6-bb07-2e6862e525ba",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "favorite_team",
+      "message": "India plays Australia at 9:49:27 PM",
+      "createdAt": "2026-02-23T11:23:18.628Z"
+    },
+    {
+      "id": "a2d68f46-b8c6-4534-bc92-f79d213cdd86",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "big_match",
+      "message": "Big match reminder: Barcelona vs Real Madrid starts soon.",
+      "createdAt": "2026-02-23T11:23:18.628Z"
+    },
+    {
+      "id": "e64c0616-773d-4b41-bd8b-80231bd632d9",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "favorite_team",
+      "message": "India plays Australia at 10:00:32 PM",
+      "createdAt": "2026-02-23T11:36:03.163Z"
+    },
+    {
+      "id": "702cdc4b-9eb0-4668-844b-1fd3c53a329f",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "big_match",
+      "message": "Big match reminder: Barcelona vs Real Madrid starts soon.",
+      "createdAt": "2026-02-23T11:36:03.163Z"
+    },
+    {
+      "id": "5fdbdfd5-7378-4c65-ac8e-c559c72428b8",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "favorite_team",
+      "message": "India plays Australia at 10:00:32 PM",
+      "createdAt": "2026-02-23T11:36:03.165Z"
+    },
+    {
+      "id": "ba1396d6-0511-4c6c-aa5c-d0a02f3cfc2a",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "big_match",
+      "message": "Big match reminder: Barcelona vs Real Madrid starts soon.",
+      "createdAt": "2026-02-23T11:36:03.165Z"
+    },
+    {
+      "id": "e30064b1-28c1-4b99-a149-0438a3e3001f",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "favorite_team",
+      "message": "India plays Australia at 10:00:32 PM",
+      "createdAt": "2026-02-23T11:36:13.593Z"
+    },
+    {
+      "id": "bcafa61c-fa5d-4e46-85aa-5cc7b97df1b2",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "big_match",
+      "message": "Big match reminder: Barcelona vs Real Madrid starts soon.",
+      "createdAt": "2026-02-23T11:36:13.593Z"
+    },
+    {
+      "id": "b706a289-03f0-457a-a3f5-668cd3cc934e",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "favorite_team",
+      "message": "India plays Australia at 10:00:32 PM",
+      "createdAt": "2026-02-23T11:36:13.596Z"
+    },
+    {
+      "id": "75a1e0b4-9002-4142-bde9-f7bc3cf1cfbe",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "big_match",
+      "message": "Big match reminder: Barcelona vs Real Madrid starts soon.",
+      "createdAt": "2026-02-23T11:36:13.596Z"
+    },
+    {
+      "id": "1307de44-fc6d-4283-bd74-21be32a76991",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "favorite_team",
+      "message": "India plays Australia at 10:00:32 PM",
+      "createdAt": "2026-02-23T11:36:14.688Z"
+    },
+    {
+      "id": "5abb4dcb-4de9-482c-a33b-d3b5bd15479a",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "big_match",
+      "message": "Big match reminder: Barcelona vs Real Madrid starts soon.",
+      "createdAt": "2026-02-23T11:36:14.688Z"
+    },
+    {
+      "id": "97565123-d361-4695-915a-b7d7737a0d09",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "favorite_team",
+      "message": "India plays Australia at 10:00:32 PM",
+      "createdAt": "2026-02-23T11:36:15.439Z"
+    },
+    {
+      "id": "23f8e7c5-b872-46ca-88c5-789f96aff78f",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "big_match",
+      "message": "Big match reminder: Barcelona vs Real Madrid starts soon.",
+      "createdAt": "2026-02-23T11:36:15.439Z"
+    },
+    {
+      "id": "73f6a378-d92e-4687-b0de-d373e1c3cdb0",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "favorite_team",
+      "message": "India plays Australia at 10:00:32 PM",
+      "createdAt": "2026-02-23T11:36:15.713Z"
+    },
+    {
+      "id": "f9cc104a-6d3d-45c4-9ba9-6d39e4fc9189",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "big_match",
+      "message": "Big match reminder: Barcelona vs Real Madrid starts soon.",
+      "createdAt": "2026-02-23T11:36:15.713Z"
+    },
+    {
+      "id": "8cca828d-2047-4681-8588-96f05caa1e19",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "favorite_team",
+      "message": "India plays Australia at 10:00:32 PM",
+      "createdAt": "2026-02-23T11:36:18.030Z"
+    },
+    {
+      "id": "4ab5b9be-491f-4dd4-9815-681eb7d75ca6",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "big_match",
+      "message": "Big match reminder: Barcelona vs Real Madrid starts soon.",
+      "createdAt": "2026-02-23T11:36:18.030Z"
+    },
+    {
+      "id": "950098e8-3feb-4f2a-8436-551757b55929",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "favorite_team",
+      "message": "India plays Australia at 10:00:32 PM",
+      "createdAt": "2026-02-23T11:36:18.032Z"
+    },
+    {
+      "id": "1c326606-12a8-4c24-a688-0ea5c5118c67",
+      "userId": "e4f480d8-f882-4817-9d64-08c98a0aeda8",
+      "type": "big_match",
+      "message": "Big match reminder: Barcelona vs Real Madrid starts soon.",
+      "createdAt": "2026-02-23T11:36:18.032Z"
+    }
+  ]
+}

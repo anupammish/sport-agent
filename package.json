@@ -1,0 +1,14 @@
+{
+  "name": "sports-companion-app",
+  "private": true,
+  "workspaces": [
+    "web",
+    "server"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace web run dev",
+    "dev:server": "npm --workspace server run dev",
+    "test:server": "npm --workspace server run test",
+    "dev": "echo 'Run \"npm run dev:server\" and \"npm run dev:web\" in separate terminals'"
+  }
+}

@@ -1,0 +1,263 @@
+:root {
+  --bg: #f4f7f1;
+  --paper: #ffffff;
+  --ink: #112a1d;
+  --muted: #4a6657;
+  --accent: #0b7a5e;
+  --accent-2: #ffb703;
+  --line: #d7e5da;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 20% 10%, #d3efe3 0%, transparent 40%),
+    radial-gradient(circle at 90% 0%, #fff2ce 0%, transparent 32%),
+    var(--bg);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+.topbar nav {
+  display: flex;
+  gap: 16px;
+}
+
+.topbar a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+main {
+  padding: 22px;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.narrow {
+  max-width: 560px;
+}
+
+.hero {
+  background: linear-gradient(120deg, #0e9f78 0%, #075a45 90%);
+  color: #effff9;
+  border-radius: 22px;
+  padding: 42px 28px;
+  box-shadow: 0 14px 35px rgba(11, 88, 63, 0.2);
+  animation: rise 0.5s ease;
+}
+
+.eyebrow {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  margin: 8px 0;
+}
+
+.chat-focus {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.chat-focus input {
+  flex: 1;
+  border: none;
+  border-radius: 999px;
+  padding: 14px 18px;
+}
+
+.chat-focus button {
+  background: var(--accent-2);
+  color: #302100;
+  border-radius: 999px;
+  padding: 0 18px;
+}
+
+.section-grid {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.stack {
+  display: grid;
+  gap: 12px;
+}
+
+.match-card,
+.prediction-card,
+.form,
+.chat-box,
+.notifications,
+.chat-input {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.match-card.highlight {
+  border-color: var(--accent);
+  box-shadow: 0 10px 22px rgba(12, 117, 88, 0.15);
+}
+
+.match-card h3,
+.prediction-card h3 {
+  margin: 6px 0;
+}
+
+.league,
+.meta,
+.subtitle {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+}
+
+.form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+.form input,
+.form select,
+.chat-input input {
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  padding: 10px;
+}
+
+button {
+  border: none;
+  background: var(--accent);
+  color: white;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.error {
+  color: #8f061b;
+}
+
+.chat-wrap {
+  max-width: 860px;
+}
+
+.prompt-row,
+.followup-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.ghost-btn {
+  display: inline-block;
+  background: #f1f8f4;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-decoration: none;
+}
+
+.cta-row {
+  margin-top: 14px;
+}
+
+.chat-box {
+  min-height: 420px;
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+
+.bubble {
+  max-width: 80%;
+  padding: 10px 12px;
+  border-radius: 12px;
+}
+
+.bubble.user {
+  justify-self: end;
+  background: #dff6ed;
+}
+
+.bubble.assistant {
+  justify-self: start;
+  background: #f9f3dc;
+}
+
+.chat-input {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+@media (max-width: 960px) {
+  .section-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
